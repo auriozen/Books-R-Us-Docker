@@ -6,3 +6,5 @@ exportToHTML/
 .env
 .env.*
 *.log
+
+.env
